@@ -1,6 +1,6 @@
 const name = "Tajudeen Oluwaseun Jelili";
 const age = 30;
-const language = "phyton"
+const language = "python and java"
 
 console.log(name)
 console.log(age)
